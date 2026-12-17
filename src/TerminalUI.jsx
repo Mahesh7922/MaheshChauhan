@@ -24,6 +24,15 @@ export default function TerminalUI() {
     },
     projects: [
       {
+        name: "VideoMindAI [AI-Powered Video & Audio Assistant]",
+        github: "https://github.com/maheshchauhanworkspace/AI_Vid_Agent",
+        link: "https://ai-vid-agent.onrender.com",
+        description: [
+          "Developed an AI-powered web application that converts YouTube videos and uploaded audio/video files into searchable transcripts, summaries, and key insights, featuring multilingual speech-to-text, vector-based semantic search, and a context-aware chatbot, with secure user authentication and data management.",
+          "Tech Stack: Python, FastAPI, JavaScript, HTML, CSS, Groq Whisper, Sarvam AI, Google Gemini, LangChain, ChromaDB, MongoDB, Clerk, Docker, Render."
+        ]
+      },
+      {
         name: "Welth [Finance Management App]",
         github: "https://github.com/Mahesh7922/welth",
         link: "https://welth-wine.vercel.app/",
